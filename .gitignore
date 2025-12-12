@@ -1,0 +1,58 @@
+# ------------------------------------
+# Target and Build Directories
+# ------------------------------------
+# Maven target directory
+target/
+# Gradle build directory (often used by Spring Boot/IDE tooling)
+/build/
+
+# Ignore specific build files if they are not inside the standard build dirs
+.mvn/wrapper/maven-wrapper.jar
+
+# Exceptions to ensure necessary resource folders are NOT ignored
+!**/src/main/**/resources/
+!**/src/main/**/build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/test/**/build/
+
+
+# ------------------------------------
+# IDE and Editor Files
+# ------------------------------------
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+# ------------------------------------
+# Logs and Temporary Files
+# ------------------------------------
+*.log
+HELP.md # Typically only needed once for initial project setup
+
+# ------------------------------------
+# Operating System Files
+# ------------------------------------
+.DS_Store # macOS
+Thumbs.db # Windows
